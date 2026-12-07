@@ -15,6 +15,8 @@ namespace Lab14_Variant6
         private string _studyForm;
         private double _averageScore;
 
+        private double _test;
+
         public string LastName
         {
             get => _lastName;
@@ -151,4 +153,5 @@ namespace Lab14_Variant6
             Console.ReadKey();
         }
     }
+    
 }
