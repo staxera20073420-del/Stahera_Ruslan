@@ -66,7 +66,7 @@ namespace Lab14_Variant6
             return $"{LastName,-15} | {Group,-7} | {AverageScore,6:F1} | {StudyForm}";
         }
     }
-
+    Hello
     [Serializable]
     public class StudentCollection
     {
